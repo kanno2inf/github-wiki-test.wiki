@@ -1,7 +1,7 @@
 Welcome to the github-wiki-test wiki!
 
 ### home
-* [home](home.md)
+* [top](top.md)
 
 #### sample
 * [page1](sample/page1)
